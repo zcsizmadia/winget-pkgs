@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: wslkit.skrog
+PackageVersion: 0.16.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: skrog.exe
+  PortableCommandAlias: skrog
+ReleaseDate: 2026-12-12
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/wslkit/skrog/releases/download/v0.16.0/skrog_0.16.0_windows_amd64.zip
+  InstallerSha256: FD8654E65E626663364CC332411E7F15C4329080E16F109E7F5832F01F194964
+- Architecture: arm64
+  InstallerUrl: https://github.com/wslkit/skrog/releases/download/v0.16.0/skrog_0.16.0_windows_arm64.zip
+  InstallerSha256: 4FC495E505CD8916CEB72C51D30D46B379705A9BC9F53D883D70B91270B5E49F
+ManifestType: installer
+ManifestVersion: 1.28.0
